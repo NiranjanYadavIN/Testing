@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Google tag (gtag.js) - Defer to idle for maximum Core Web Vitals score -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-KTBV5TPLF8', {
+        send_page_view: true
+      });
+
+      function loadGtag() {
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-KTBV5TPLF8';
+        document.head.appendChild(script);
+      }
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(loadGtag);
+      } else {
+        window.addEventListener('load', loadGtag);
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RevaTools Kit - Professional Web Utilities</title>
+    <meta name="description" content="RevaTools Kit is an ultra-fast, client-side suite of free utility tools designed for creators, developers, and writers." />
+    <!-- Preconnect to Font Servers for fast parallel downloads -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Non-render-blocking font style loading (PageSpeed gold standard) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'" />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+    </noscript>
+    
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div id="root">
+      <!-- Minimal, Stable Pre-rendered Static Shell to eliminate Cumulative Layout Shift (CLS) -->
+      <div class="min-h-screen flex flex-col bg-slate-50 text-slate-900 font-sans antialiased">
+        <!-- Header matches React Header exactly -->
+        <header class="sticky top-0 z-40 bg-white border-b border-slate-200/80 backdrop-blur-md">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+              <div class="w-10 h-10 rounded-xl bg-slate-900 flex items-center justify-center">
+                <svg class="w-6 h-6 text-amber-500" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16 2L28 9V23L16 30L4 23V9L16 2Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M12 10H18.5C21 10 21 14 18.5 14H12V22" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M15 14L20 22" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="16" cy="16" r="1.5" fill="#f59e0b" />
+                </svg>
+              </div>
+              <div>
+                <span class="font-display font-bold text-xl tracking-tight text-slate-900">
+                  RevaTools<span class="text-amber-500">Kit</span>
+                </span>
+                <p class="text-[10px] font-mono text-slate-400 tracking-wider -mt-0.5 uppercase">
+                  Free Browser Kits
+                </p>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Main workspace skeleton matches the React Suspense fallback exactly to eliminate CLS -->
+        <main class="flex-grow">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center flex flex-col items-center justify-center min-h-[400px]">
+            <div class="w-10 h-10 border-4 border-amber-500 border-t-transparent rounded-full animate-spin mb-4"></div>
+            <p class="text-slate-500 text-sm font-medium font-sans">Initializing workspace...</p>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- Non-JS Fallback for Search Engine Indexing and Crawling (Zero CLS impact for dynamic users) -->
+    <noscript>
+      <div class="bg-white py-12 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h1 class="text-3xl font-display font-extrabold text-slate-900 mb-4">RevaTools Kit - Professional Web Utilities</h1>
+          <p class="text-slate-600 mb-8">
+            An ultra-fast suite of free client-side utility tools. No databases, no data streams, and zero logs. 100% private.
+          </p>
+          <h2 class="text-xl font-bold text-slate-900 mb-6 font-display">Popular Tools Directory</h2>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+            <a href="/utm-builder" class="text-indigo-600 hover:underline">UTM Campaign Link Builder</a>
+            <a href="/json-formatter-beautifier" class="text-indigo-600 hover:underline">JSON Formatter & Beautifier</a>
+            <a href="/uuid-generator" class="text-indigo-600 hover:underline">UUID Generator (v4 / v5)</a>
+            <a href="/whatsapp-link-generator" class="text-indigo-600 hover:underline">WhatsApp Direct Chat Link Maker</a>
+            <a href="/javascript-minifier" class="text-indigo-600 hover:underline">JavaScript Code Minifier</a>
+            <a href="/sha-generator" class="text-indigo-600 hover:underline">SHA Hash Generator</a>
+            <a href="/image-compressor" class="text-indigo-600 hover:underline">Image Compressor & Optimizer</a>
+            <a href="/binary-to-text" class="text-indigo-600 hover:underline">Binary to Plain Text Translator</a>
+            <a href="/bmi-calculator" class="text-indigo-600 hover:underline">BMI Fitness & Health Calculator</a>
+            <a href="/percentage-calculator" class="text-indigo-600 hover:underline">Percentage & Share Calculator</a>
+            <a href="/discount-calculator" class="text-indigo-600 hover:underline">Retail & Sales Discount Calculator</a>
+            <a href="/sip-calculator" class="text-indigo-600 hover:underline">SIP Mutual Fund Calculator</a>
+            <a href="/contact" class="text-indigo-600 hover:underline">Contact RevaTools Support</a>
+            <a href="/about" class="text-indigo-600 hover:underline">About RevaTools Project</a>
+            <a href="/privacy-policy" class="text-indigo-600 hover:underline">Privacy Policy</a>
+            <a href="/terms-and-conditions" class="text-indigo-600 hover:underline">Terms & Conditions</a>
+            <a href="/disclaimer" class="text-indigo-600 hover:underline">Disclaimer</a>
+          </div>
+        </div>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

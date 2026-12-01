@@ -1,0 +1,6 @@
+{
+  "name": "RevaTools Kit",
+  "description": "RevaTools Kit is a professional, high-performance, and SEO-optimized suite of free browser-based utility tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

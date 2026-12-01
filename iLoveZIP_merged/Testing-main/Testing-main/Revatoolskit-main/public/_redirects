@@ -1,0 +1,3 @@
+# Netlify SPA Redirects Rule
+# Maps all incoming URL paths back to the index.html fallback so React routing handles rendering without throwing 404s
+/*    /index.html   200
