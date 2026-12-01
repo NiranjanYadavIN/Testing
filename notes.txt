@@ -1,3 +1,0 @@
-Demo upload file
-
-You can use this ZIP to test uploading files to a GitHub repository.
